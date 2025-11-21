@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashbord</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+       <nav>
+  <h1>GeneDB & HMM Analysis</h1>
+  <ul>
+    <li onclick="goHome()">Home</li>
+    <li onclick="goAbout()">About Us</li>
+    <li onclick="goContact()">Contact Us</li>
+  </ul>
+</nav>
+
+<header>welcome to Gene Sequence Database with HMM Analysis for Identifying Stress-Tolerance Genes</header>
+<script>
+  function goHome() {
+    window.location.href = "index.html";
+  }
+  function goAbout() {
+    window.location.href = "about.html";
+  }
+  function goContact() {
+    window.location.href = "contact.html";
+  }
+</script>
+
+        <main>
+    <h2 id="upload">Upload Gene Sequences</h2>
+    <label class="upload-box" for="fileInput">
+      ⬆️ Drag & Drop or Click to Upload FASTA
+      <input type="file" id="fileInput" accept=".fasta,.fa">
+    </label>
+    <h3> Paste sequences manually:</h3>
+    <textarea id="fastaInput" placeholder=">Seq1\nATGCCGT...\n>Seq2\nTTGACCA..."></textarea>
+    <button onclick="runAnalysis()">Run HMM Scan</button>
+  </main>
+</body>
+</html>

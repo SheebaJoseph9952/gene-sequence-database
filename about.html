@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <nav>
+  <h1>GeneDB & HMM Analysis</h1>
+    <ul>
+    <li onclick="goHome()">Home</li> 
+    <li onclick="goAbout()">About Us</li>
+    <li onclick="goContact()">Contact Us</li>
+    </ul>
+  </nav>
+  <div class="content">
+    <h1>About Us</h1>
+    <p>
+      The Gene Sequence Database with HMM Analysis is a research-driven platform designed to support 
+      the identification of stress-tolerance genes in crops. Climate change, drought, salinity, and 
+      heat stress pose serious challenges to agricultural productivity.
+    </p>
+    <p>
+      Our system integrates:
+      <br>. A curated gene sequence database storing validated stress-tolerance and resistance genes.
+      <br>. A web-based interface for submitting sequences.
+      <br>. Hidden Markov Model (HMM) analysis via HMMER.
+      <br>. Visualization tools for matches and alignments.
+    </p>
+    <p>
+      This project makes gene discovery faster and more accurate, helping develop climate-resilient 
+      crops and improve food security.
+    </p>
+    <p> Future directions include expanding the database to cover 
+      multiple species.</p>
+  </div>
+
+  <script>
+    function goHome() {
+      window.location.href = "index.html"; // your dashboard page
+    }
+    function goAbout() {
+      window.location.href = "about.html"; // current page
+    }
+     function goContact() {
+    window.location.href = "contact.html";
+  }
+  </script>
+</body>
+</html>
